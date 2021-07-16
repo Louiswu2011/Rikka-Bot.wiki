@@ -1,1 +1,6 @@
-Welcome to the Rikka-Bot wiki!
+# 欢迎来到Rikka Bot Wiki！
+可能有用的页面：
+
+* 绑定玩家
+* 指令一览
+* 作者联系方式
